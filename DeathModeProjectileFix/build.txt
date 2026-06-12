@@ -1,0 +1,3 @@
+displayName = DeathModeProjectileFix
+author = MiniMacDon
+version = 0.1
